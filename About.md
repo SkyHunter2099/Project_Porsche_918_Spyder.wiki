@@ -4,10 +4,12 @@
 ## Proyecto de Taller de Programacion
 
 ---
+![](https://vignette.wikia.nocookie.net/formula-e/images/8/88/Porsche_Logo.png/revision/latest?cb=20180523224315)
+
+
+---
 
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
-
-![Porsche](Project_Porsche_918_Spyder/Visual_Porsche/1200px-Porsche_logo.svg.png) 
 
 ---
 
@@ -19,12 +21,12 @@
 
 ---
 
-Profesor:
+**Profesor:**
 * Master Pedro Gutiérrez García.
 
 ---
 
-Integrantes:
+**Integrantes:**
 * Adrian Gomez
 * Julio Varela
 * David Robles
