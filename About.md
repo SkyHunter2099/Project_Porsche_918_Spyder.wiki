@@ -1,20 +1,36 @@
-### Área Académica de Ingeniería en Computadores
+---
 
-### Programa de Licenciatura en Ingeniería en Computadores
+# Project_Porshe_918_Spyder
+## Proyecto de Taller de Programacion
 
-### Curso: CE-1102 TALLER DE PROGRAMACION
+---
 
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
-### Proyecto
-Carrito a Control Remoto (RC-Car)
- 
-### Realizado por:
-* David Robles Vargas 2019046824
-* Enrique (Abandonó)
- 
-### Profesor:
-Master Pedro Gutiérrez García.
- 
-### Cartago, CR.
-### Fecha: mayo 28, 2019
+---
+
+****Área Académica de Ingeniería en Computadores****
+
+****Programa de Licenciatura en Ingeniería en Computadores****
+
+****Curso: CE-1102 TALLER DE PROGRAMACION****
+
+---
+
+Profesor:
+* Master Pedro Gutiérrez García.
+
+---
+
+Integrantes:
+* Adrian Gomez
+* Julio Varela
+* David Robles
+
+---
+
+****Cartago, CR.****
+
+****I Semestre 2019.****
+
+---
