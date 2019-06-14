@@ -1,11 +1,13 @@
 ---
 
-# Project_Porshe_918_Spyder
+# Project_Porsche_918_Spyder
 ## Proyecto de Taller de Programacion
 
 ---
 
 ![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
+
+![Porsche](Project_Porsche_918_Spyder/Visual_Porsche/1200px-Porsche_logo.svg.png) 
 
 ---
 
