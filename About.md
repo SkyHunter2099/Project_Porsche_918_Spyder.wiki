@@ -1,7 +1,7 @@
 ---
 
 # Project_Porsche_918_Spyder
-## Proyecto de Taller de Programacion
+## Proyecto 3 de Taller de Programacion
 
 ---
 ![](https://vignette.wikia.nocookie.net/formula-e/images/8/88/Porsche_Logo.png/revision/latest?cb=20180523224315)
@@ -27,9 +27,9 @@
 ---
 
 **Integrantes:**
-* Adrian Gomez
-* Julio Varela
-* David Robles
+* Adrian Gomez Garro 2019219617
+* Julio Varela Venegas 2019008041
+* David Robles Vargas 2019046824
 
 ---
 
