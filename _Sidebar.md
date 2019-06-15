@@ -2,7 +2,7 @@
 
 *[Conclusiones - Descripción del problema](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/wiki/Conclusiones---Descripci%C3%B3n-del-problema)
 
-*[Recomendaciones](https://github.com/diabloget/RC-Car-2/wiki/Recomendaciones)
+*[Recomendaciones](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/wiki/Recomendaciones)
 
 *[Análisis de resultados]()
 
