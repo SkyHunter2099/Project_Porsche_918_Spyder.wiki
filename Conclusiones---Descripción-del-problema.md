@@ -2,6 +2,8 @@ El objetivo del tercer proyecto era crear una interfaz para hacer uso del carro 
 
 # Nueva Interfáz Gráfica.
 En la interfaz como se mencionó anteriormente, se tuvieron que hacer varias ventanas, de las cuales había una que requería mucho más trabajo que las demás y era la de test-drive, debido a que era requisito que se pudiese interactuar con ella y que ésta generase repercuciones en el carro según nuestras acciones.
+![TestDrive](https://cdn.discordapp.com/attachments/589219701696102405/590082319365177344/Sketch.png)
+La imagen de arriba pertenece a el interior de un Porsche, la cual fue modificada añadiéndole botones para usarla en el Test-drive
 
 # Asignaciones en el teclado.
 Se debía de poder enviar comandos al carro a control remoto con las teclas de nuestra computadora, en especial los comandos de movimiento para los que se buscaba poder mover el auto con las flechas de cada dirección ubicadas en el teclado.
