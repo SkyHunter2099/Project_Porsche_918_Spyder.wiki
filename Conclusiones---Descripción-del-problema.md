@@ -9,7 +9,9 @@ La imagen de arriba pertenece a el interior de un Porsche, la cual fue modificad
 # Asignaciones en el teclado.
 Se debía de poder enviar comandos al carro a control remoto con las teclas de nuestra computadora, en especial los comandos de movimiento para los que se buscaba poder mover el auto con las flechas de cada dirección ubicadas en el teclado.
 
-# Placa pre-perforada
+![Teclado ahí por joda :V](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/blob/master/About%20David/Logitech-G513-carbon-review05.jpg)
+
+# Placa pre-perforada 
 Se tuvo que cambiar todo el circuito logrado anteriormente desde la protoboard a una nueva placa pre-perforada y corrigiendo algunos errores en éste presentes en la protoboard.
 
 ![Placa](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/blob/master/About%20David/WhatsApp%20Image%202019-06-17%20at%201.34.29%20AM.jpeg)
