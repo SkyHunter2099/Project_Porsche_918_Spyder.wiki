@@ -9,6 +9,8 @@ Se debía de poder enviar comandos al carro a control remoto con las teclas de n
 # Placa pre-perforada
 Se tuvo que cambiar todo el circuito logrado anteriormente desde la protoboard a una nueva placa pre-perforada y corrigiendo algunos errores en éste presentes en la protoboard.
 
+![Placa](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/blob/master/About%20David/WhatsApp%20Image%202019-06-17%20at%201.34.29%20AM.jpeg)
+
 # Guardar información
 Algunos datos de las escuderías, pilotos y autos debían estar almacenados en un documento que permitiese una lectura de estos y también algún intercambio entre ellos
 
