@@ -7,4 +7,4 @@ En el caso de que haya dificultad para la lectura de alguno de los diagramas, se
 ![Diagrama de módulos](https://github.com/diabloget/RC-Car-2/blob/master/Diagramas/Diag%20Modulos.png)
 
 # Diagrama de pruebas.
-![Diagrama de Pruebas]()
+![Diagrama de Pruebas](https://github.com/SkyHunter2099/Project_Porsche_918_Spyder/blob/master/About%20David/Untitled%20Diagram.png)
